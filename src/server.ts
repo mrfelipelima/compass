@@ -3,8 +3,6 @@ import { endpointPontos } from './routes/pontos'
 
 export const app = express()
 
-// HTTP => GET; POST; PUT; PATCH; DELETE;
-
 app.use(express.json())
 app.use(endpointPontos)
 
